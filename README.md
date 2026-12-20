@@ -1,8 +1,8 @@
-# prooffetch-verify
+# Verify archived ProofFetch documents | Steel Lantern
 
-Check a [ProofFetch](https://prooffetch.steellantern.com) response yourself, without trusting ProofFetch.
+Use this offline checker for earlier ProofFetch documents only. New [FluxProof Agent Fetch](https://fluxproof.steellantern.com/agent-fetch) results use a different format. Keep the original page bytes intact; converting line endings changes their fingerprint.
 
-ProofFetch returns a public web page as numbered paragraphs with two SHA-256 fingerprints:
+ProofFetch returned a public web page as numbered paragraphs with two SHA-256 fingerprints:
 
 - `rawSha256`: the exact bytes the page's server sent.
 - `contentSha256`: the page's text after a fixed cleanup (tags removed, whitespace tidied).
@@ -16,7 +16,7 @@ Needs Node.js 20 or newer. No dependencies.
 Run it straight from GitHub:
 
 ```sh
-npx github:equinoxaifinance-rgb/prooffetch-verify response.json page.html
+npx github:steel-lantern/prooffetch-verify response.json page.html
 ```
 
 Or clone this repository, then:
